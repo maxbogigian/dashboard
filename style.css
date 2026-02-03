@@ -1,0 +1,27 @@
+/*
+
+Not finished, moving on to javascript as it is my priority but will finish afterwards.
+
+*/
+
+body{
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-rows: 20% 80%;
+    height: 100vh;
+}
+
+.sidebar {
+    background-color: rgba(0, 134, 216);
+    grid-row: 1 / 3;
+    color: white;
+    text-align: center;
+}
+
+.main {
+    background-color: rgba(225, 231, 241);
+}
